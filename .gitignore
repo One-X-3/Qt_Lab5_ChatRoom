@@ -1,0 +1,21 @@
+# Qt 构建产物
+build-*/
+*.pro.user
+*.pro.user.*
+
+# 编译生成的文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Debug 和 Release 目录
+debug/
+release/
+
+# 其他临时文件
+*.autosave
