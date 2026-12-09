@@ -81,7 +81,7 @@
            <widget class="QTextEdit" name="roomTextEdit"/>
           </item>
           <item>
-           <widget class="QListWidget" name="userlistWidget">
+           <widget class="QListWidget" name="userListWidget">
             <property name="minimumSize">
              <size>
               <width>120</width>
