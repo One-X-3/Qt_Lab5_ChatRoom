@@ -14,10 +14,9 @@ void ChatServer::incomingConnection(qintptr socketDescriptor)
       worker->deleteLater();
       return;
   }
-
+  connect(worker, &ServerWorker::logMessage, this, &ChatServer::logMessage);
   m_clients.append(worker);
-  emit logmessage("新的用户连接上了");
-
+  emit logMessage("新的用户连接上了");
 }
 
 void ChatServer::stopServer()

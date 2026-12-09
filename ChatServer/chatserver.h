@@ -15,7 +15,7 @@ protected:
     void incomingConnection(qintptr socketDescriptor) override;
 
 signals:
-    void logmessage(const QString &msg);
+    void logMessage(const QString &msg);
 
 public slots:
     void stopServer();
