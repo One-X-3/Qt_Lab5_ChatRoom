@@ -170,7 +170,7 @@
              <item row="1" column="1">
               <widget class="QLineEdit" name="usernameEdit">
                <property name="text">
-                <string>杜</string>
+                <string/>
                </property>
               </widget>
              </item>
@@ -182,7 +182,7 @@
               </widget>
              </item>
              <item row="1" column="0">
-              <widget class="QLabel" name="label_3">
+              <widget class="QLabel" name="currentUserLabel">
                <property name="text">
                 <string>昵称：</string>
                </property>
